@@ -17,6 +17,12 @@ A local-first research utility for comparing aggregate ML experiment metrics, vi
 
 ![CohortLens desktop dashboard with synthetic aggregate results](docs/dashboard.png)
 
+## Try it offline
+
+**[Download the portable demo (ZIP)](https://github.com/YousufJumani/CohortLens/raw/refs/heads/main/demo/CohortLens-offline.zip)**
+
+Extract the ZIP and open `CohortLens.html` in a current desktop browser. The full dashboard, synthetic dataset, CSV import and report exports work locally without Node.js, Python, a login, a server or an internet connection. Browser policies for local files may restrict persistent storage, so export your work before closing the tab.
+
 ## Why build this?
 
 Model averages alone can conceal cohort-level regressions. A model might improve on one dataset while getting worse on another. CohortLens consolidates aggregate results across runs into an inspectable comparison, keeping reported confidence intervals, missing results and unequal sample counts visible.
@@ -53,6 +59,15 @@ Open the address shown by Vite. To verify the production build:
 npm run build
 npm run preview
 ```
+
+To reproduce the portable ZIP from the production build:
+
+```bash
+npm run build
+python tools/build_offline.py
+```
+
+The generator inlines the built JavaScript, CSS and logo, and produces a reproducible archive at `demo/CohortLens-offline.zip`. The offline browser test extracts an independently generated archive, disables the network, opens the HTML directly, imports aggregate data and verifies report download.
 
 The generated `dist/` directory is a self-contained static site. It can be served from a static host, including GitHub Pages, with no backend. The app makes no third-party requests during normal use. Local browser storage retains the dataset; this is not a service-worker-based offline PWA.
 
@@ -92,7 +107,8 @@ Import `cohort-results.csv` into the dashboard. The CLI computes tie-aware Mannâ
 | `src/sample.ts` | Explicitly synthetic demonstration cohorts and metrics |
 | `src/App.tsx` | Responsive React dashboard, SVG chart, import/export controls and local storage |
 | `tools/aggregate_predictions.py` | Standard-library Python local score-to-metric aggregation |
-| `tests/` | Domain, statistical aggregation and browser interaction tests |
+| `tools/build_offline.py` | Reproducible offline ZIP packager |
+| `tests/` | Domain, statistical aggregation, offline packaging and browser interaction tests |
 
 ## Quality checks
 
@@ -100,7 +116,7 @@ Import `cohort-results.csv` into the dashboard. The CLI computes tie-aware Mannâ
 npm ci
 npm run build
 npm test
-python -m unittest discover -s tests -p 'test_aggregate.py'
+python -m unittest discover -s tests -p 'test_*.py'
 npx playwright install chromium
 npm run test:e2e
 ```
