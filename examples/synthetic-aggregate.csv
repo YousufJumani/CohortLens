@@ -1,0 +1,13 @@
+experiment,cohort,metric,value,n,ci_low,ci_high
+Candidate,Site A,AUROC,1.00000000,4,,
+Candidate,Site A,AUPRC,1.00000000,4,,
+Candidate,Site A,BRIER,0.06750000,4,,
+Candidate,Site B,AUROC,0.75000000,4,,
+Candidate,Site B,AUPRC,0.83333333,4,,
+Candidate,Site B,BRIER,0.21250000,4,,
+Reference,Site A,AUROC,0.75000000,4,,
+Reference,Site A,AUPRC,0.83333333,4,,
+Reference,Site A,BRIER,0.18250000,4,,
+Reference,Site B,AUROC,1.00000000,4,,
+Reference,Site B,AUPRC,1.00000000,4,,
+Reference,Site B,BRIER,0.12500000,4,,

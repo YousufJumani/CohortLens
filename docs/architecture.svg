@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="320" viewBox="0 0 1140 320" role="img" aria-labelledby="title desc">
+<title id="title">CohortLens architecture</title><desc id="desc">Predictions can be locally aggregated with Python, or aggregate CSV files imported. The domain layer validates and compares scores. The dashboard visualizes the comparison; local storage and report export stay on-device.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 7 4 0 8Z" fill="#72a48a"/></marker></defs>
+<rect width="1140" height="320" rx="16" fill="#eef4eb"/><g font-family="Arial,sans-serif">
+<text x="34" y="44" font-size="14" letter-spacing="2" font-weight="700" fill="#5d856e">COHORTLENS · DATA FLOW</text>
+<text x="34" y="80" font-size="28" font-weight="700" fill="#213e30">One local, transparent workflow</text>
+<g fill="#ffffff" stroke="#d3e1d2"><rect x="34" y="114" width="200" height="122" rx="11"/><rect x="263" y="114" width="200" height="122" rx="11"/><rect x="492" y="114" width="200" height="122" rx="11"/><rect x="721" y="114" width="200" height="122" rx="11"/><rect x="950" y="114" width="154" height="122" rx="11"/></g>
+<g font-size="12" letter-spacing="1" font-weight="700" fill="#52846a"><text x="51" y="137">01 / INPUT</text><text x="280" y="137">02 / AGGREGATE</text><text x="509" y="137">03 / VALIDATE</text><text x="738" y="137">04 / COMPARE</text><text x="967" y="137">05 / EXPORT</text></g>
+<g font-size="16" font-weight="700" fill="#2c4c38"><text x="51" y="165">Local predictions</text><text x="280" y="165">Python utility</text><text x="509" y="165">TypeScript core</text><text x="738" y="165">React dashboard</text><text x="967" y="165">Reports</text></g>
+<g font-size="12" fill="#708878"><text x="51" y="189">Or aggregate CSV</text><text x="51" y="208">No identifiers needed</text><text x="280" y="189">AUROC · AP · Brier</text><text x="280" y="208">Aggregate rows only</text><text x="509" y="189">Schema &amp; intervals</text><text x="509" y="208">Duplicate checks</text><text x="738" y="189">Cohort deltas &amp; CI</text><text x="738" y="208">Local browser storage</text><text x="967" y="189">Markdown</text><text x="967" y="208">and CSV</text></g>
+<g stroke="#72a48a" stroke-width="2.2" marker-end="url(#arrow)"><path d="M235 175h24"/><path d="M464 175h24"/><path d="M693 175h24"/><path d="M922 175h24"/></g>
+<rect x="35" y="260" width="1069" height="32" rx="7" fill="#dcebd8"/><text x="51" y="281" font-size="12" font-weight="700" fill="#4f725b">PRIVACY BOUNDARY · Files are parsed and analyzed on the device. The app requires no API keys or backend.</text>
+</g></svg>

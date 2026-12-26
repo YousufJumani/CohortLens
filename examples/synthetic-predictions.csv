@@ -1,0 +1,17 @@
+experiment,cohort,label,score
+Reference,Site A,0,0.2
+Reference,Site A,0,0.7
+Reference,Site A,1,0.8
+Reference,Site A,1,0.6
+Candidate,Site A,0,0.1
+Candidate,Site A,0,0.4
+Candidate,Site A,1,0.9
+Candidate,Site A,1,0.7
+Reference,Site B,0,0.1
+Reference,Site B,0,0.3
+Reference,Site B,1,0.4
+Reference,Site B,1,0.8
+Candidate,Site B,0,0.2
+Candidate,Site B,0,0.6
+Candidate,Site B,1,0.4
+Candidate,Site B,1,0.7
